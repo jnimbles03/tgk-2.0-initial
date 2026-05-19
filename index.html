@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Momentum — keep moving forward." />
+  <title>Momentum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <nav class="nav">
+    <a href="#" class="logo">
+      <span class="logo-mark"></span>
+      <span class="logo-text">Momentum</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#waitlist">Waitlist</a></li>
+    </ul>
+    <a href="#waitlist" class="nav-cta">Get early access</a>
+  </nav>
+
+  <main class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Now in private beta
+      </span>
+
+      <h1 class="headline">
+        <span class="line"><span>Keep</span></span>
+        <span class="line"><span>moving</span></span>
+        <span class="line gradient"><span>forward.</span></span>
+      </h1>
+
+      <p class="subhead">
+        Momentum turns scattered effort into compounding progress.
+        Track what matters, build streaks that stick, and ship the work
+        that pushes you forward — every single day.
+      </p>
+
+      <form class="waitlist" id="waitlist" onsubmit="return joinWaitlist(event)">
+        <input
+          type="email"
+          name="email"
+          placeholder="you@domain.com"
+          required
+          aria-label="Email address"
+        />
+        <button type="submit">
+          <span>Join the waitlist</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </form>
+      <p class="micro" id="waitlist-status">No spam. One launch email. Unsubscribe in one click.</p>
+
+      <div class="meta">
+        <div class="meta-item">
+          <div class="meta-value">12,438</div>
+          <div class="meta-label">on the waitlist</div>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-item">
+          <div class="meta-value">98%</div>
+          <div class="meta-label">streak retention</div>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-item">
+          <div class="meta-value">Q3 2026</div>
+          <div class="meta-label">public launch</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Build streaks</span><span>·</span>
+        <span>Compound progress</span><span>·</span>
+        <span>Stay accountable</span><span>·</span>
+        <span>Ship daily</span><span>·</span>
+        <span>Outrun yesterday</span><span>·</span>
+        <span>Build streaks</span><span>·</span>
+        <span>Compound progress</span><span>·</span>
+        <span>Stay accountable</span><span>·</span>
+        <span>Ship daily</span><span>·</span>
+        <span>Outrun yesterday</span><span>·</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>© <span id="year"></span> Momentum</span>
+    <span class="foot-sep">·</span>
+    <a href="#">Privacy</a>
+    <span class="foot-sep">·</span>
+    <a href="#">Terms</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
